@@ -1,6 +1,6 @@
 # ClickShots
 
-Takes a screenshot every time you click the mouse, and names each picture after the button you clicked. Made for writing step-by-step guides, such as "how to install Granola".
+Takes a screenshot every time you click the mouse, and names each picture after the button you clicked. Use it to turn anything you do on a Windows computer into a step-by-step guide: installing a program, changing a setting, filling in a form, showing a colleague a tech tip.
 
 You need a Windows 10 or 11 computer. Setup takes about 10 minutes and is done once.
 
@@ -51,7 +51,7 @@ When Claude says it is done, you can close the window.
 ## Recording
 
 1. Double-click **ClickShots - Start Recording** on your Desktop (or `Start-Recording.cmd` in `Documents\clickshots`).
-2. Type a short name, for example `granola-install`, and press **Enter**.
+2. Type a short name, for example `email-signature` or `install-zoom`, and press **Enter**.
 3. Do the thing you want to document. Every click saves a picture.
 4. To stop, press **Ctrl + Shift + F12**. The folder with your pictures opens.
 
@@ -63,11 +63,11 @@ While recording:
 | Ctrl + Shift + F10 | Pause, and press again to continue |
 | Ctrl + Shift + F12 | Stop |
 
-What you get, in `Documents\clickshots\recordings\<name>_<date>_<time>`:
+Each recording gets its own folder, so you can make as many guides as you like. What you get, in `Documents\clickshots\recordings\<name>_<date>_<time>`:
 
-- Numbered pictures, for example `003_143212_click_Install-button_Granola-Setup.png`, with a red box around the button you clicked.
+- Numbered pictures, for example `003_143212_click_Save-button_Signatures-and-Stationery.png`, with a red box around the button you clicked.
 - A `raw` folder with the same pictures without the red box.
-- `steps.md`, a list of the steps in order ("Step 3 - Click "Install" (button) in "Granola Setup"").
+- `steps.md`, a list of the steps in order ("Step 3 - Click "Save" (button) in "Signatures and Stationery"").
 
 Good to know:
 

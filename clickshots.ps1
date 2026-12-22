@@ -1,11 +1,11 @@
 <#
 .SYNOPSIS
-  Takes a screenshot on every mouse click, for building step-by-step tutorials.
+  Takes a screenshot on every mouse click, for building step-by-step guides and tech tips.
 
 .DESCRIPTION
   Start it from PowerShell in the folder where the screenshots should go:
 
-      powershell -ExecutionPolicy Bypass -File .\clickshots.ps1 -Name granola-install
+      powershell -ExecutionPolicy Bypass -File .\clickshots.ps1 -Name email-signature
 
   A folder <Name>_<date>_<time> is created in the current folder. Each mouse
   press saves one PNG taken BEFORE the click reaches the application, so the
@@ -14,8 +14,8 @@
   click point when no control is found);
   its name goes into the file name and into steps.md.
 
-      003_143212_click_Install-button_Granola-Setup.png
-      raw\003_143212_click_Install-button_Granola-Setup.png   (no markings)
+      003_143212_click_Save-button_Signatures-and-Stationery.png
+      raw\003_143212_click_Save-button_Signatures-and-Stationery.png   (no markings)
       steps.md                                                (tutorial outline)
 
   Hotkeys while it runs:
