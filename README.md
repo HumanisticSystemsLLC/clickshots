@@ -37,7 +37,7 @@ Copy everything in the box below, paste it into Claude, and press **Enter**:
 ```
 Please set up ClickShots for me. I am not technical, so do each step yourself and tell me in plain words what happened.
 1. Check whether Git is installed (git --version). If it is not, install Git for Windows with: winget install --id Git.Git -e --source winget   (if winget is missing, tell me to download it from https://git-scm.com/downloads/win and wait for me).
-2. Download ClickShots into my Documents folder: git clone REPO_URL "$HOME\Documents\clickshots"   (if Git was just installed and the command is not found, use the full path "C:\Program Files\Git\cmd\git.exe").
+2. Download ClickShots into my Documents folder: git clone https://github.com/ICHarmony/clickshots.git "$HOME\Documents\clickshots"   (if Git was just installed and the command is not found, use the full path "C:\Program Files\Git\cmd\git.exe").
 3. Put a shortcut to Documents\clickshots\Start-Recording.cmd on my Desktop, named "ClickShots - Start Recording".
 4. Read Documents\clickshots\MEMORY.md, then tell me how to start my first recording.
 ```
