@@ -1,0 +1,5 @@
+# recordings made with Start-Recording.cmd or by running the script in this folder
+recordings/
+*_20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]_[0-9][0-9][0-9][0-9][0-9][0-9]/
+# Wine test bench: tied to one Linux workstation (prefix, outputs, local image names)
+winetest/
